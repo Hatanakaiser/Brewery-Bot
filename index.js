@@ -59,7 +59,7 @@ if (reaction.message.id === TARGET_MESSAGE_ID) {
             const channel = guild.channels.cache.get(WELCOME_CHANNEL_ID);
             if (channel) {
                 // <@ユーザーID> と書くとメンションになります
-                channel.send(`いらっしゃいませ <@${user.id}> さん！🍺\nゆっくりしていってくださいね！`);
+                channel.send(`いらっしゃいませ <@${user.id}> さん！🍺\nルールを守って楽しく過ごしてくださいね💞`);
             }
             // ▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲▲
 
