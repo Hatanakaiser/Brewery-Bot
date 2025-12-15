@@ -45,7 +45,7 @@ client.on('messageReactionAdd', async (reaction, user) => {
     }
 
     // 3. 対象のメッセージ かつ スタンプが指定のものか（今回はスタンプの種類は何でもOKにしています）
-if (reaction.message.id === TARGET_MESSAGE_ID) {
+if (reaction.message.id === TARGET_MESSAGE_ID && reaction.emoji.name === '🍻') {
         console.log(`${user.tag} がリアクションしました！`);
 
         const guild = reaction.message.guild;
